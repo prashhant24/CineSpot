@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineSpot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h1>🎬 CineSpot</h1>
+  <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()">☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="index.html#movies">Movie</a>
+    <a href="booking.html" onclick="localStorage.removeItem('selectedMovie')">Booking</a>
+    <a href="contact.html">Contact</a>
+    <a href="admin.html">Admin</a>
+    <a href="login.html" id="navLogin">Login</a>
+    <a href="#" id="navLogout" onclick="logout(); return false;" style="display:none">Logout</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div>
+    <h2>Experience the Magic of Cinema</h2>
+    <button onclick="goToBooking()">Book Now</button>
+  </div>
+</section>
+
+<section id="movies">
+  <h2>Now Streming</h2>
+
+  <div class="movies">
+   <div class="movie-card">
+      <img src="images/f1 image.jpg">
+      <div>
+        <h4>F1 the movie</h4>
+        <p>Action • Drama</p>
+        <button onclick="selectMovie('F1 the movie')">Book Tickets</button>
+      </div>
+      </div>
+
+         <div class="movie-card">
+      <img src="images/oppenheimer image.jpg">
+      <div>
+        <h4>Oppenheimer</h4>
+        <p>Biography • History</p>
+        <button onclick="selectMovie('Oppenheimer')">Book Tickets</button>
+      </div>
+      </div>
+    
+       <div class="movie-card">
+      <img src="images/Interstellar.jpg">
+      <div>
+        <h4>Interstellar</h4>
+        <p>Sci-Fi</p>
+        <button onclick="selectMovie('Interstellar')">Book Tickets</button>
+      </div>
+      </div>
+
+    <div class="movie-card">
+      <img src="images/inception image.jpg">
+      <div>
+        <h4>Inception</h4>
+        <p>Sci-Fi • </p>
+        <button onclick="selectMovie('Inception')">Book Tickets</button>
+      </div>
+      </div>
+    
+    <div class="movie-card">
+      <img src="images/avenger image.jpg">
+      <div>
+        <h4>Avengers: End Game</h4>
+        <p>Action</p>
+        <button onclick="selectMovie('Avengers: End Game')">Book Tickets</button>
+      </div>
+      </div>
+
+         <div class="movie-card">
+      <img src="images/jamesbond image.jpeg">
+      <div>
+        <h4>James Bond: No Time To Die</h4>
+        <p>Action • Use of substances</p>
+        <button onclick="selectMovie('James Bond: No Time To Die')">Book Tickets</button>
+      </div>
+      </div>
+
+       <div class="movie-card">
+      <img src="images/furious2 image.jpg">
+      <div>
+        <h4>2 Fast 2 Furious</h4>
+        <p>Action </p>
+        <button onclick="selectMovie('2Fast 2 Furious')">Book Tickets</button>
+      </div>
+      </div>
+  
+       <div class="movie-card">
+      <img src="images/kungfu image.webp">
+      <div>
+        <h4>Kunfu Hustle</h4>
+        <p>Martial Arts</p>
+        <button onclick="selectMovie('Kunfu Hustle')">Book Tickets</button>
+      </div>
+      </div>
+
+         <div class="movie-card">
+      <img src="images/titanic image.webp">
+      <div>
+        <h4>Titanic</h4>
+        <p>Mature themes • Romance</p>
+        <button onclick="selectMovie('Titanic')">Book Tickets</button>
+      </div>
+      </div>
+    
+         <div class="movie-card">
+      <img src="images/scarface image.webp">
+      <div>
+        <h4>Scarface</h4>
+        <p>Action • Mature themes</p>
+        <button onclick="selectMovie('Scarface')">Book Tickets</button>
+      </div>
+      </div>
+    
+         <div class="movie-card">
+      <img src="images/donnie brasco image.jpg">
+      <div>
+        <h4>Donnie Brasco</h4>
+        <p>Action • Mature themes</p>
+        <button onclick="selectMovie('Donnie Brasco')">Book Tickets</button>
+      </div>
+      </div>
+  
+         <div class="movie-card">
+      <img src="images/god father image.jpg">
+      <div>
+        <h4>The Godfather</h4>
+        <p>Action • Violence</p>
+        <button onclick="selectMovie('The Godfather')">Book Tickets</button>
+      </div>
+      </div>
+</section>
+
+<footer>
+  <p>© 2026 CineSpot | All rights reserved</p>
+</footer>
+
+<script src="auth.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
